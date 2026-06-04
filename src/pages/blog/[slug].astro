@@ -1,0 +1,45 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { render } from 'astro:content'; 
+
+import '../../styles/global.css';
+
+export async function getStaticPaths() {
+  const blogEntries = await getCollection('blog');
+  
+  // Berikan tipe data eksplisit pada parameter 'entry' di sini
+  return blogEntries.map((entry: CollectionEntry<'blog'>) => ({
+    params: { slug: entry.id }, 
+    props: { entry },
+  }));
+}
+
+// Definisikan tipe data untuk properti Astro yang diterima halaman ini
+interface Props {
+  entry: CollectionEntry<'blog'>;
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{entry.data.title}</title>
+    <meta name="description" content={entry.data.description} />
+  </head>
+  <body class="bg-slate-950 text-slate-100 py-12">
+    <article class="max-w-2xl mx-auto px-4 prose prose-invert">
+      <a href="/" class="text-blue-400 hover:underline text-sm block mb-6">&larr; Kembali ke Portfolio</a>
+      <h1 class="text-3xl font-bold text-white mb-2">{entry.data.title}</h1>
+      <p class="text-slate-500 text-sm mb-8">Diterbitkan pada {new Date(entry.data.pubDate).toLocaleDateString('id-ID')}</p>
+      
+      <!-- Komponen Content di bawah ini akan merender isi Markdown menjadi HTML murni secara otomatis -->
+      <div class="space-y-4">
+        <Content />
+      </div>
+    </article>
+  </body>
+</html>
