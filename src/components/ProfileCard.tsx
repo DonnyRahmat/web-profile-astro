@@ -13,7 +13,8 @@ import {
   Cloud,
   Code,
   Brush,
-  Layers
+  Layers,
+  BookOpen
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { 
@@ -55,11 +56,12 @@ export default function ProfileCard() {
     { id: 'about', name: 'About', icon: User },
     { id: 'projects', name: 'Projects', icon: Briefcase },
     { id: 'skills', name: 'Skills & Tech', icon: Code2 },
+    { id: 'blog', name: 'Blog', icon: BookOpen },
   ];
 
   const stats = [
     { label: 'Years Experience', value: '3+' },
-    { label: 'Production Apps', value: '12+' },
+    { label: 'Production Apps', value: '5+' },
     { label: 'Enterprises', value: '5+' }
   ];
 
@@ -73,9 +75,10 @@ export default function ProfileCard() {
       description: "Automated production deployment pipelines for Indonesia Stock Exchange core subsystems using ArgoCD, Jenkins, and Kubernetes orchestration.",
       tags: ["Kubernetes", "ArgoCD", "Jenkins", "Prometheus"],
       images: [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590204/ss_project/idx_dev_server/Untitled2_oq0qur.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590202/ss_project/idx_dev_server/Untitled3_uywrin.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590215/ss_project/idx_dev_server/Untitled4_odmbfr.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590201/ss_project/idx_dev_server/Untitled5_mhrd3x.png"
       ]
     },
     {
@@ -87,9 +90,9 @@ export default function ProfileCard() {
       description: "Reengineered a legacy Java monolith into a modern Golang microservices system, integrating external IDX APIs for efficient XBRL data processing. Developed a responsive frontend using React and TypeScript, significantly improving system scalability and performance.",
       tags: ["Postgres", "Golang", "Keycloak", "React TypeScript", "Radix UI", "TanStack"],
       images: [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590133/ss_project/xbrl/1-_List_nz8igx.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590131/ss_project/xbrl/2_-_Informasi_Emiten_mqusfq.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590146/ss_project/xbrl/3_-_Detail_Tindak_Lanjut_qmlppb.png",
       ]
     },    
     {
@@ -101,9 +104,21 @@ export default function ProfileCard() {
       description: "Developed an enterprise Human Resource Information System to centralize employee records, assets, and vendor data. Automated core HR workflows, streamlining attendance tracking, payroll processing, and administrative operations. ",
       tags: ["Laravel PHP", "PostgreSQL", "Apache", "React TypeScript", "Radix UI", "TanStack", "Leaflet", "Docker"],
       images: [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590068/ss_project/csa/Screenshot_15_yykxam.png",
+        // "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590066/ss_project/csa/Screenshot_14_bgg55z.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590064/ss_project/csa/Screenshot_13_k6te41.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590063/ss_project/csa/Screenshot_12_p60dww.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590061/ss_project/csa/Screenshot_11_x9liqs.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590060/ss_project/csa/Screenshot_10_kdvd9x.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590059/ss_project/csa/Screenshot_9_f3exzm.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590057/ss_project/csa/Screenshot_8_hj81np.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590056/ss_project/csa/Screenshot_7_tshbfb.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590055/ss_project/csa/Screenshot_6_l2dlhq.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590053/ss_project/csa/Screenshot_5_tn0dwf.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590052/ss_project/csa/Screenshot_4_ucg2w8.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590051/ss_project/csa/Screenshot_3_tpgg8x.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590049/ss_project/csa/Screenshot_2_r2uneh.png",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590048/ss_project/csa/Screenshot_1_leafje.png"
       ]
     },    
     {
@@ -115,9 +130,7 @@ export default function ProfileCard() {
       description: "Developed the CRM system for Kawasan Industri Terpadu Batang, including both backend development and cloud infrastructure setup using Docker and Nginx.",
       tags: ["Docker", "Nginx", "Linux Server", "Portainer"],
       images: [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
+        "https://res.cloudinary.com/dbcqrmdpc/image/upload/f_auto,q_auto/v1780590020/ss_project/kitb/1_jxqfnc.png",
       ]
     },
     {
@@ -148,7 +161,7 @@ export default function ProfileCard() {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-12 space-y-24">
+    <div className="max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-12 pb-12 space-y-24">
       {/* HEADER NAVIGATION */}
       <nav className={cn(
         "sticky top-4 z-50 flex items-center justify-between p-4 rounded-2xl border border-slate-800/80 backdrop-blur-md transition-all duration-300",
@@ -162,17 +175,21 @@ export default function ProfileCard() {
         <div className="flex gap-1 bg-slate-950/60 p-1 rounded-xl border border-slate-800/40">
           {navigation.map(item => (
             <button
-              key={item.id}
-              onClick={() => {
+            key={item.id}
+            onClick={() => {
+              if (item.id === 'blog') {
+                window.location.href = '/blog';
+              } else {
                 setActiveSection(item.id);
                 document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              }}
-              className={cn(
-                "flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300",
-                activeSection === item.id 
-                  ? "bg-gradient-to-r from-blue-600 to-blue-500 text-white shadow-lg shadow-blue-500/20" 
-                  : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/40"
-              )}
+              }
+            }}
+            className={cn(
+              "flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300",
+              activeSection === item.id 
+                ? "bg-gradient-to-r from-blue-600 to-blue-500 text-white shadow-lg shadow-blue-500/20" 
+                : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/40"
+            )}
             >
               <item.icon className="w-4 h-4" />
               <span className="hidden sm:inline">{item.name}</span>
@@ -201,14 +218,15 @@ export default function ProfileCard() {
 
           <div className="flex flex-wrap gap-4">
             <a 
-              href="mailto:mohammad.donnyrk@gmail.com"
+              href="mailto:rahmatdonny70@gmail.com"
               className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-slate-950 font-semibold hover:bg-slate-200 transition-colors shadow-lg shadow-white/5"
             >
               <Mail className="w-4 h-4" /> Contact Me
             </a>
             <a 
               href="/cv.pdf" 
-              download
+              target="_blank"
+              rel="noreferrer noopener"
               className="flex items-center gap-2 px-6 py-3 rounded-xl border border-slate-800 bg-slate-900/50 text-slate-200 font-semibold hover:border-slate-700 hover:bg-slate-800/50 transition-all"
             >
               <Download className="w-4 h-4" /> Download CV
@@ -216,10 +234,10 @@ export default function ProfileCard() {
           </div>
 
           <div className="flex gap-4 pt-2">
-            <a href="https://github.com" className="p-3 rounded-xl border border-slate-800 bg-slate-900/30 text-slate-400 hover:text-white hover:border-slate-700 transition-all">
+            <a href="https://github.com/DonnyRahmat" className="p-3 rounded-xl border border-slate-800 bg-slate-900/30 text-slate-400 hover:text-white hover:border-slate-700 transition-all">
               <Github className="w-5 h-5" />
             </a>
-            <a href="https://linkedin.com" className="p-3 rounded-xl border border-slate-800 bg-slate-900/30 text-slate-400 hover:text-white hover:border-slate-700 transition-all">
+            <a href="https://www.linkedin.com/in/m-donny-rahmat-kurniawan/" className="p-3 rounded-xl border border-slate-800 bg-slate-900/30 text-slate-400 hover:text-white hover:border-slate-700 transition-all">
               <Linkedin className="w-5 h-5" />
             </a>
           </div>
@@ -289,7 +307,7 @@ export default function ProfileCard() {
               </DrawerTrigger>
               <DrawerContent className="p-6 bg-slate-950 border-t border-slate-800">
                 <div className="max-w-3xl mx-auto w-full space-y-6">
-                  <Carousel images={project.images} />
+                  <Carousel images={project.images} className='pt-5'/>
                   <div className="space-y-2">
                     <h2 className="text-3xl font-bold text-white">{project.title}</h2>
                     <p className="text-slate-400 font-medium">{project.company} • {project.year} • {project.duration}</p>

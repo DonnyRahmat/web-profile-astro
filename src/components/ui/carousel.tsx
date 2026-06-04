@@ -28,8 +28,9 @@ export const Carousel = ({ images, className }: { images: string[], className?: 
               <img 
                 src={src} 
                 alt={`Project image ${index + 1}`} 
+                loading="lazy"
                 className="w-full h-auto rounded-xl"
-                style={{ width: '500px' }}
+                style={{ width: '500px' }}                
               />
             </div>
           ))}
