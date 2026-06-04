@@ -142,16 +142,14 @@ export default function ProfileCard() {
       description: "Developed a customer broadcasting portal using CakePHP, Mustache, and MySQL for managing OBS and YouTube streams. Built an internal AWS transcoder management tool via PHP and AWS SDK, and successfully audited and corrected legacy database calculation errors to restore financial and data accuracy.",
       tags: ["MySQL", "CakePHP", "AWS", "AWS SDK", "Mustache", "JavaScript", "CSS"],
       images: [
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
         "https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500&auto=format&fit=crop",
       ]
     }
   ];
 
   const skills = [
     { name: "Backend Development (PHP, Golang)", icon: Code, years: "5+ Years" },
-    { name: "Frontend Development (HTML, CSS, React, TypeScript)", icon: Brush, years: "5+ Years" },
+    { name: "Frontend Development (HTML, CSS, React)", icon: Brush, years: "5+ Years" },
     { name: "Containerization & Orchestration (K8s, Docker)", icon: Server, years: "3+ Years" },
     { name: "CI/CD & GitOps Automation (ArgoCD, Jenkins)", icon: Layers, years: "1+ Years" },
     { name: "Cloud Infrastructure Management", icon: Cloud, years: "2+ Years" },
